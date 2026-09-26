@@ -16,6 +16,6 @@ Finally, you'll need to define board specification and stackup. The stackup is t
 https://github.com/wisp/wisp6-hardware/releases#release-V2.1
 
 # BOM
-If trying to order more of the same hardware design, the most common problem is BOM items being out of stock of unavailable, end of life (EOL), etc. You will need to find replacments for those parts with similar specifications. Parts in the RF design need to be carefully selected to match specifications of the old parts.
+When ordering additional quantity with no design changes, the most common problem is BOM items being out of stock of unavailable, end of life (EOL), etc. You will need to find replacments for those parts with similar specifications. Parts in the RF design need to be carefully selected to match specifications of the old parts.
 
 In some cases, a compatible part that physically fits on the existing design won't exist, and you'll need to make a hardware design modification to fit the new part.
